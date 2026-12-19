@@ -1,12 +1,28 @@
-function findDoublers(string) {
+function countVowels(string) {
     let count = 0;
-    for (let i = 1; i < string.length; i++) {
-        if (string[count] === string[i]) {
-            return true
+    for (const i of string) {
+        switch (i) {
+            case "a":
+                count++;
+                break;
+            case "e":
+                count++;
+                break;
+            case "i":
+                count++;
+                break;
+            case "o":
+                count++;
+                break;
+            case "u":
+                count++;
+                break;
+            default:
+                break;
         }
-        count++
     }
-    return false
-};
+    return count;
+}
 
-console.log(findDoublers("heloo"));
+
+console.log(countVowels("string"))
